@@ -1,0 +1,169 @@
+
+<!DOCTYPE html>
+<html lang="en-KE">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration</title>
+</head>
+
+<body>
+
+    <h2>Student Registration Form</h2>
+
+    <form action="/register" method="post">
+
+        <label for="fullname">Full Name:</label>
+        <input
+            type="text"
+            id="fullname"
+            name="fullname"
+            minlength="3"
+            placeholder="George Ndiki"
+            required
+        >
+
+        <br><br>
+
+        <label for="regno">Registration Number:</label>
+        <input
+            type="text"
+            id="regno"
+            name="regno"
+            placeholder="5676"
+            required
+        >
+
+        <br><br>
+
+        <label for="email">Email:</label>
+        <input
+            type="email"
+            id="email"
+            name="email"
+            placeholder="example@email.com"
+            required
+        >
+
+        <br><br>
+
+        <label for="phone">Phone Number:</label>
+        <input
+            type="tel"
+            id="phone"
+            name="phone"
+            pattern="[0-9]{10}"
+            placeholder="0712345678"
+            required
+        >
+
+        <br><br>
+
+        <label for="age">Age:</label>
+        <input
+            type="number"
+            id="age"
+            name="age"
+            min="18"
+            max="35"
+            required
+        >
+
+        <br><br>
+
+        <label for="password">Password:</label>
+        <input
+            type="password"
+            id="password"
+            name="password"
+            minlength="8"
+            required
+        >
+
+        <br><br>
+
+        <label for="confirm">Confirm Password:</label>
+        <input
+            type="password"
+            id="confirm"
+            name="confirm"
+            minlength="8"
+            required
+        >
+
+        <br><br>
+
+        <p>Gender:</p>
+
+        <input
+            type="radio"
+            id="male"
+            name="gender"
+            value="male"
+            required
+        >
+        <label for="male">Male</label>
+
+        <input
+            type="radio"
+            id="female"
+            name="gender"
+            value="female"
+        >
+        <label for="female">Female</label>
+
+        <br><br>
+
+        <label for="course">Select Your Course:</label>
+
+        <select id="course" name="course" required>
+            <option value="" selected disabled>
+                Select your course
+            </option>
+
+            <option value="Computer Science">
+                Computer Science
+            </option>
+
+            <option value="IT">
+                Information Technology
+            </option>
+
+            <option value="Engineering">
+                Engineering
+            </option>
+        </select>
+
+        <br><br>
+
+        <button type="submit">Register</button>
+
+    </form>
+
+    <script>
+
+        const form = document.querySelector("form");
+
+        form.addEventListener("submit", function(event) {
+
+            const password =
+                document.getElementById("password").value;
+
+            const confirm =
+                document.getElementById("confirm").value;
+
+            if (password !== confirm) {
+
+                event.preventDefault();
+
+                alert("Passwords do not match!");
+
+            }
+
+        });
+
+    </script>
+
+</body>
+</html>

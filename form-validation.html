@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang = "us eg">   
+    <title> Student registration.</title>
+</html>
+<body>
+    <form action = "/register" method = "post">
+        <label>Full Name</label>
+        <input
+        type = "text"
+        minlength="3"
+        placeholder="George Ndiki"
+        reguired>
+         <br><br>
+        <label>Registration Number</label>
+        <input
+        type = "number"
+        placeholder = "5676"
+        reguired
+        >
+        <br><br>
+        <label>Email</label>
+        <input 
+        type = "email"
+        placeholder = "exlample@email.com"
+        required>
+        <br><br>
+        <label>Phone Number</label>
+        <input
+        type = "number"
+        minlength = "10"
+        maxlength = "10"
+        placeholder = "0712345678"
+        required 
+        > 
+        <br><br>
+        <label>Age</label>
+        <input
+        type = "number"
+        min = "18"
+        max = "35"
+        placeholder = "20"
+        required
+        >
+        <br><br>
+        <label>Password</label>
+        <input
+        type = "password"
+        minlength="8"
+        placeholder = "December"
+        required 
+        >
+        <br><br>
+        <label>Confirm password</label>
+        <input
+         type = "password"
+        minlength="8"
+        placeholder = "December"
+        required 
+        >
+        <br><br>
+        <label>Male</label>
+        <input    
+        type = "radio" name = "gender" value = "male"
+        >
+        <label>Female
+            <input  type= "radio" name = "gender" value = "female>"
+            
+            >
+        </label>
+        <br><br>
+        <lable for = "Course">Select your ourses</lable>
+           <select name="course">
+           <option value="">Select your course</option>
+           <option value="Computer Science" selected>
+           Computer Science
+           </option>
+           <option value="IT">Information Technology</option>
+           <option value="Engineering">Engineering</option>
+           </select>
+           <br><br>
+           <button>Submit</button>
+
+
+
+
+
+    </form>
+</body>
+</html>
